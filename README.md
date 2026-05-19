@@ -58,10 +58,10 @@ The project culminates in a **Streamlit Web Application** that acts as an intera
 
 The pipeline is split into three main parts:
 
-### 1. Generate the Data
-Create the synthetic customer database (`data/customer_data.csv`).
+### 1. Data
+ customer database (`data/customer_data.csv`).
 ```bash
-python generate_data.py
+customer_data.csv
 ```
 
 ### 2. Train the Model & Run EDA
@@ -74,11 +74,4 @@ python churn_analysis_and_modeling.py
 Once the models and data are generated, launch the interactive dashboard!
 ```bash
 streamlit run app.py
-```
-This will automatically open the web app in your default browser at `http://localhost:8501`.
-
-## 📈 Preview
-*(You can add a screenshot of your Streamlit dashboard here once you upload to GitHub!)*
-```markdown
-![Streamlit App Screenshot](link-to-image.png)
 ```
